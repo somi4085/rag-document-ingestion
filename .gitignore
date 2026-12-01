@@ -40,3 +40,14 @@ htmlcov/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+
+# All generated ChromaDB databases
+data/vector_store/
+data/vector_store_benchmark/
+data/vector_store_cpu/
+data/vector_store_memory/
+
+# Persistent document registry
+data/document_registry.json
+data/document_registry.tmp
