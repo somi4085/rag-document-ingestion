@@ -1,0 +1,2 @@
+Invoice Number: INV001
+Amount: 5000

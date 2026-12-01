@@ -1,0 +1,12 @@
+pypdf
+python-docx
+beautifulsoup4
+pandas
+numpy
+sentence-transformers
+chromadb
+pytest
+pytest-benchmark
+psutil
+pyyaml
+tqdm
